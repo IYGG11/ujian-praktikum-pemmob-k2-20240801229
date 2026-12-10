@@ -1,55 +1,31 @@
 # Campus Lost & Found
 
-| | |
-|---|---|
-| Nama | Masyhuri Yudhistira |
-| NIM | 20240801229 |
-| Kategori NIM | Ganjil |
-| Kelas | [isi kelas] |
-| Paket | 3 Set B |
+Nama: Masyhuri Yudhistira
+
+NIM: 20240801229
+
+Kategori NIM: Ganjil
+
+Kelas: [isi kelas]
+
+Paket Soal: Paket 3 Set B
 
 ## Deskripsi
 
-Campus Lost & Found adalah aplikasi Flutter untuk mencatat barang yang hilang dan barang yang ditemukan di lingkungan kampus. Data awal diambil dari API JSONPlaceholder (`/comments`), lalu disimpan ke file lokal `lost_items.json` supaya tetap bisa dibuka tanpa internet.
-
-## Fitur
-
-- Splash berisi nama dan NIM
-- Daftar barang dalam GridView 2 kolom, beserta status Hilang/Ditemukan
-- Hapus barang (DELETE ke API dan hapus dari file lokal)
-- Buat laporan barang dengan validasi form
-- Ambil lokasi pakai geolocator (kalau gagal pakai koordinat -6.1754, 106.8272)
-- Detail barang dan tombol ubah status Hilang/Ditemukan
-- Rekap jumlah barang Hilang dan Ditemukan
-- Pengaturan bahasa Indonesia/English
-- Tema Light/Dark warna oranye
-- Data disimpan di file lokal (path_provider)
-- Unit test dan widget test
+Jadi ini aplikasi Flutter buat lapor barang hilang atau barang yang ketemu di kampus, Pak. Data awalnya diambil dari API, terus bisa nambah laporan baru, ganti status hilang/ketemu, hapus barang, sama ambil lokasi pakai GPS. Datanya disimpen di file lokal, bisa ganti bahasa Indonesia/Inggris, dan ada mode terang/gelap juga.
 
 ## Screenshot
 
-### Halaman
+Mohon maaf Pak, screenshot halaman aplikasi, mode terang/gelap, bahasa ID/EN, sama hasil flutter test-nya ada di folder screenshots ya Pak.
 
-| Splash | Daftar Barang | Buat Laporan |
-|---|---|---|
-| ![Splash](screenshots/01_splash.png) | ![Daftar Barang](screenshots/02_daftar_barang.png) | ![Buat Laporan](screenshots/03_buat_laporan.png) |
+![Splash Mode Terang](screenshots/Screenshot%202026-12-10%20100351.png)
 
-| Detail | Rekap & Pengaturan |
-|---|---|
-| ![Detail](screenshots/04_detail.png) | ![Rekap & Pengaturan](screenshots/05_rekap_pengaturan.png) |
+![Splash Mode Gelap](screenshots/Screenshot%202026-12-10%20100401.png)
 
-### Light / Dark
+![Daftar Barang](screenshots/Screenshot%202026-12-10%20100416.png)
 
-| Light | Dark |
-|---|---|
-| ![Light](screenshots/06_light.png) | ![Dark](screenshots/07_dark.png) |
+![Drawer](screenshots/Screenshot%202026-12-10%20100425.png)
 
-### Bahasa
+![Buat Laporan](screenshots/Screenshot%202026-12-10%20100436.png)
 
-| Indonesia | English |
-|---|---|
-| ![Indonesia](screenshots/08_bahasa_id.png) | ![English](screenshots/09_bahasa_en.png) |
-
-### Output flutter test
-
-![flutter test](screenshots/10_flutter_test.png)
+![Rekap dan Pengaturan](screenshots/Screenshot%202026-12-10%20100450.png)
